@@ -1,0 +1,1 @@
+<?php require(" wp-load.php\); = get_option(\tutor_option\); [\enable_course_ajax_add_to_cart\] = \\; [\redirect_to_checkout_after_add_to_cart\] = \1\; update_option(\tutor_option\, ); echo \Tutor AJAX Disabled and Redirect Enabled!\; ?>

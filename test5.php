@@ -1,0 +1,1 @@
+<?php require(" wp-load.php\); = wc_get_page_id(\checkout\); = get_post(); if () { ->post_content = \[woocommerce_checkout]\; wp_update_post(); echo \Checkout page updated to classic shortcode.\; } else { echo \Checkout page not found.\; } ?>

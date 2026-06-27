@@ -1,0 +1,30 @@
+# WordPress Configuration
+wp-config.php
+
+# WordPress Uploads & Media (Dynamic content)
+wp-content/uploads/
+
+# Backups & Archives
+wp-content/ai1wm-backups/
+wp-content/plugins/all-in-one-wp-migration/storage/
+wp-content/backups-dup-lite/
+wp-content/upgrade/
+*.wpress
+*.zip
+*.tar
+*.gz
+*.rar
+
+# Cache & Logs
+wp-content/cache/
+wp-content/litespeed/
+wp-content/w3tc-config/
+*.log
+error_log
+.htaccess.bk
+
+# OS & IDE Files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

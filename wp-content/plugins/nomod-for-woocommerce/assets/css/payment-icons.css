@@ -1,0 +1,29 @@
+.nomod-payment-icons-wrapper {
+  display: block;
+  margin-top: 12px;
+}
+
+.nomod-payment-method-label-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.nomod-payment-method-title {
+  display: block;
+}
+
+.nomod-payment-icons {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 0;
+}
+
+.nomod-payment-icon {
+  height: 28px;
+  width: auto;
+  object-fit: contain;
+  display: inline-block;
+}
